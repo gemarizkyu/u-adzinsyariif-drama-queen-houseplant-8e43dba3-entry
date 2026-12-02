@@ -7,6 +7,7 @@ Deterministic: no clock, no randomness, no network, no model calls.
 The line is 123 characters, one line, inside the 1-140 gate.
 """
 
+# Entry point: writes the one-line complaint to /output/entry.txt.
 import os
 from pathlib import Path
 
@@ -19,6 +20,7 @@ SETUP = "You watered me once, in March, then told your friends I 'thrive on negl
 PUNCH = "I am dying, and the succulent saw everything."
 
 
+# The em dash joins setup and punch into a single 123-character line.
 def build_line() -> str:
     """Assemble the single complaint line from its two beats.
 
